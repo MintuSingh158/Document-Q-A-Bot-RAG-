@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: docchat-rag
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /api/docs
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
+      - key: NO_BROWSER
+        value: "1"
