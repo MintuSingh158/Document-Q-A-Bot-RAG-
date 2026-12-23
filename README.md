@@ -121,7 +121,6 @@ source env/bin/activate   # Windows: env\Scripts\activate
 ### 3. Install dependencies
 ```bash
 pip install -r requirements.txt
-pip install pypdf python-dotenv
 ```
 
 ### 4. Configure your Gemini API key
